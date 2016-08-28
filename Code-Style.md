@@ -5,8 +5,9 @@ In the interest of neatness, readability, and ease of maintenance, the following
 ## BRACKETS
 
 Brackets should be matched vertically, always. This creates an easy visual representation of scope and helps to prevent stupid errors.
-    //example
-    void foo(int arg)
-    {
-        printf("The argument is %d\n", arg);
-    }
+
+     //example
+     void foo(int arg)
+     {
+         printf("The argument is %d\n", arg);
+     }
