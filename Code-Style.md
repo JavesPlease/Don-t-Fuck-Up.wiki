@@ -30,7 +30,7 @@ Every new scope should be indented by one tab. This helps to differentiate betwe
 
 ### Variable naming
 
-- Always name your variables something meaningful! The one exception to this is in loops, using incrementers i, j, or k because this is standard practice.
+- Always name your variables something meaningful! The one exception to this is in loops: using incrementers i, j, or k is fine because it is common practice and readily identifiable.
 - Camel case should always be used. This helps to split variable names up in a way similar to spaces. 
 - Hungarian notation should always be used with member variables. It is not necessary with local variables, and should be considered based on readability. This helps to keep typing and scope clear at all times.
 
